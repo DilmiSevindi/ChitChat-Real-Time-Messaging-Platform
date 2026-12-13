@@ -6,11 +6,9 @@
 
 <p align="center">   A Full-Stack Cross-Platform Real-Time Messaging Application </p>
 
-<p align="center">   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/> 
-<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white"/> </p>
+<p align="center">   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/NativeWind-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white"/> </p>
 
-<p align="center">   <img src="https://img.shields.io/badge/Java%20EE-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>   
-<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/GlassFish-v5-orange?style=for-the-badge"/></p>
+<p align="center">   <img src="https://img.shields.io/badge/Java%20EE-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/GlassFish-v5-orange?style=for-the-badge"/> </p>
 
 <p align="center">   <img src="https://img.shields.io/badge/Communication-WebSockets-blue?style=flat-square"/> <img src="https://img.shields.io/badge/Platform-Cross--Platform-success?style=flat-square"/> </p>
 
@@ -96,32 +94,6 @@ flowchart TD
 5. **MySQL:** Stores application data, including user profiles and message histories.
 6. **Media Storage:** Supports uploaded media files.
 
-## 📸 Application Screenshots
-
-Here are some screenshots showcasing the ChitChat mobile application.
-
-### 👤 Profile Setup & Avatar Selection
-
-<p align="center">   <img src="screenshots/profile-setup.webp" width="230" alt="ChitChat profile setup and avatar selection screen"/> </p>
-
-### 💬 Messaging Interface
-
-<p align="center">   <img src="screenshots/chat-screen.png" width="230" alt="ChitChat messaging interface"/> </p>
-
-### 👥 Contacts & Home Screen
-
-<p align="center">
-&#x20; \<img src="screenshots/home-screen.png" width="230" alt="ChitChat home screen"/>
-</p>
-
-### ⚙️ Settings & Themes
-
-<p align="center">
-&#x20; <img src="screenshots/settings-screen.png" width="230" alt="ChitChat settings screen"/>
-</p>
-
-*Add your actual application screenshots to the screenshots folder and update the filenames above. Remove any screenshot sections that do not apply.*
-
 ## 📂 Project Structure
 
 The project contains a mobile frontend and a Java EE backend.
@@ -154,6 +126,83 @@ ChitChat/
 
 *Note: This is an illustrative structure. Adjust the folder names and file paths to match your actual project.*
 
+## ⚙️ Installation & Setup
+
+Follow the steps below to set up the project locally.
+
+### Prerequisites
+
+Make sure you have the following tools installed:
+
+- Node.js and npm
+- Expo development tools
+- Java Development Kit (JDK)
+- GlassFish Server v5
+- MySQL Server
+- Maven (if required by the backend project)
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/DilmiSevindi/ChitChat-Real-Time-Messaging-Platform.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd ChitChat-Real-Time-Messaging-Platform
+```
+
+### 2. Frontend Setup
+
+Navigate to your frontend directory:
+
+```bash
+cd frontend
+```
+
+Install the required dependencies:
+
+```bash
+npm install
+```
+
+Start the Expo development server:
+
+```bash
+npx expo start
+```
+
+Follow the Expo instructions to run the application on a supported device or emulator.
+
+### 3. Backend Setup
+
+Navigate to your backend directory:
+
+```bash
+cd backend
+```
+
+Configure the required database connection and application server settings.
+
+If your backend uses Maven, build the application using:
+
+```bash
+mvn clean package
+```
+
+Deploy the generated application package to GlassFish Server v5 using your project's deployment configuration.
+
+### 4. Database Configuration
+
+1. Start the MySQL server.
+2. Create the required application database.
+3. Configure the database connection settings.
+4. Configure Hibernate according to your project setup.
+5. Ensure the backend can connect successfully to MySQL.
+
+**Important:** Update the installation instructions with your actual database name, connection settings, and deployment configuration. Never publish database passwords or private credentials.
+
 ## 🎯 Project Objectives
 
 - Build a cross-platform real-time messaging application.
@@ -181,7 +230,7 @@ Software Engineering Student | Full-Stack Developer
 
 Interested in mobile application development, backend engineering, database management, and modern software technologies.
 
-<p align="center">   <a href="[https://github.com/DilmiSevindi](https://github.com/DilmiSevindi)">     <img src="[https://img.shields.io/badge/GitHub-DilmiSevindi-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-DilmiSevindi-181717?style=for-the-badge\&logo=github)"/>  </a> </p>
+<p align="center"> <a href="https://github.com/DilmiSevindi"> <img src="https://img.shields.io/badge/GitHub-DilmiSevindi-181717?style=for-the-badge&logo=github"/> </a> </p>
 
 ## 📄 License & Copyright
 
