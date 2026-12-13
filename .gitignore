@@ -1,0 +1,40 @@
+
+# Node.js
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Java build files
+target/
+build/
+*.class
+*.war
+*.ear
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Gradle
+.gradle/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
